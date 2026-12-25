@@ -8,6 +8,8 @@
 
 **Two small open models, running on your own machine, command rival saucer teams in your terminal.**
 
+It also works as a game benchmark for open language models. Put any two Hugging Face models in charge of the rival teams, from small ones like Qwen3-0.6B up to 14B models on large cards and Macs, and the games won, kills and cows are kept for each model pair. Its main page is [LLM Dogfight on BuildForPeople](https://buildforpeople.dev/p/llm-dogfight).
+
 [![ci](https://github.com/AlveeeRahman/llm-dogfight/actions/workflows/ci.yml/badge.svg)](https://github.com/AlveeeRahman/llm-dogfight/actions/workflows/ci.yml)
 [![models on Hugging Face](https://github.com/AlveeeRahman/llm-dogfight/actions/workflows/models.yml/badge.svg)](https://github.com/AlveeeRahman/llm-dogfight/actions/workflows/models.yml)
 [![release](https://img.shields.io/github/v/release/AlveeeRahman/llm-dogfight?display_name=tag)](https://github.com/AlveeeRahman/llm-dogfight/releases)
